@@ -44,7 +44,7 @@ Vom ersten simulierten Angriff bis zum messbaren Kulturwandel — ohne Ballast, 
 
 | | |
 |---|---|
-| **🎣 Phishing-Simulationen** | Realistische, anpassbare Kampagnen zeigen Mitarbeitenden, wie aktuelle Angriffe wirklich aussehen — ohne echtes Risiko |
+| **🎣 Phishing-Simulationen** | Realistische, anpassbare Kampagnen zeigen Mitarbeitern, wie aktuelle Angriffe wirklich aussehen — ohne echtes Risiko |
 | **🎓 Trainings, die hängen bleiben** | Kurze, interaktive Lerneinheiten statt stundenlanger Pflichtvideos — direkt in den Arbeitsalltag integrierbar |
 | **📊 Reporting & Metriken** | Klickraten, Meldequoten und Lernfortschritt auf einen Blick |
 | **🔒 Datenschutz zuerst** | DSGVO-konform, datensparsam und auf Wunsch komplett selbst gehostet |
@@ -56,7 +56,7 @@ Vom ersten simulierten Angriff bis zum messbaren Kulturwandel — ohne Ballast, 
 ## So funktioniert's
 
 **01 · Kampagne aufsetzen** — Vorlagen für Phishing-Simulationen und Trainings auswählen, in wenigen Minuten startklar
-**02 · Team trainieren** — Mitarbeitende erleben realistische Angriffe, lernen aus Fehlern und melden verdächtige Mails souverän
+**02 · Team trainieren** — Mitarbeiter erleben realistische Angriffe, lernen aus Fehlern und melden verdächtige Mails souverän
 **03 · Fortschritt messen** — Dashboards zeigen, wie Klickraten sinken und Meldequoten steigen
 
 ---
